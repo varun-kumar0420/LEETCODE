@@ -62,6 +62,7 @@
 | [0011-container-with-most-water](https://github.com/varun-kumar0420/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0033-search-in-rotated-sorted-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/varun-kumar0420/LEETCODE/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/varun-kumar0420/LEETCODE/tree/master/0048-rotate-image) |
 | [0162-find-peak-element](https://github.com/varun-kumar0420/LEETCODE/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/varun-kumar0420/LEETCODE/tree/master/0485-max-consecutive-ones) |
@@ -101,6 +102,7 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/varun-kumar0420/LEETCODE/tree/master/0012-integer-to-roman) |
+| [0048-rotate-image](https://github.com/varun-kumar0420/LEETCODE/tree/master/0048-rotate-image) |
 | [0168-excel-sheet-column-title](https://github.com/varun-kumar0420/LEETCODE/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0189-rotate-array) |
 | [1903-largest-odd-number-in-string](https://github.com/varun-kumar0420/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
@@ -111,6 +113,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/varun-kumar0420/LEETCODE/tree/master/0048-rotate-image) |
 | [0867-transpose-matrix](https://github.com/varun-kumar0420/LEETCODE/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/varun-kumar0420/LEETCODE/tree/master/1572-matrix-diagonal-sum) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/varun-kumar0420/LEETCODE/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
