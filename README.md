@@ -107,6 +107,7 @@
 | [0048-rotate-image](https://github.com/varun-kumar0420/LEETCODE/tree/master/0048-rotate-image) |
 | [0168-excel-sheet-column-title](https://github.com/varun-kumar0420/LEETCODE/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/varun-kumar0420/LEETCODE/tree/master/0231-power-of-two) |
 | [1903-largest-odd-number-in-string](https://github.com/varun-kumar0420/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/varun-kumar0420/LEETCODE/tree/master/1927-sum-game) |
 | [2864-maximum-odd-binary-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/2864-maximum-odd-binary-number) |
@@ -145,4 +146,12 @@
 | [0035-search-insert-position](https://github.com/varun-kumar0420/LEETCODE/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/varun-kumar0420/LEETCODE/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/varun-kumar0420/LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/varun-kumar0420/LEETCODE/tree/master/0231-power-of-two) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/varun-kumar0420/LEETCODE/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
