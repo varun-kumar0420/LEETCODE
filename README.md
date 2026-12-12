@@ -66,6 +66,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/varun-kumar0420/LEETCODE/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/varun-kumar0420/LEETCODE/tree/master/0048-rotate-image) |
+| [0136-single-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/varun-kumar0420/LEETCODE/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/varun-kumar0420/LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0189-rotate-array) |
@@ -155,6 +156,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/varun-kumar0420/LEETCODE/tree/master/0231-power-of-two) |
 | [0645-set-mismatch](https://github.com/varun-kumar0420/LEETCODE/tree/master/0645-set-mismatch) |
 ## Recursion
