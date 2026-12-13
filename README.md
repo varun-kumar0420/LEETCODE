@@ -70,6 +70,7 @@
 | [0162-find-peak-element](https://github.com/varun-kumar0420/LEETCODE/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/varun-kumar0420/LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/varun-kumar0420/LEETCODE/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/varun-kumar0420/LEETCODE/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/varun-kumar0420/LEETCODE/tree/master/0704-binary-search) |
@@ -91,6 +92,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/varun-kumar0420/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/varun-kumar0420/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0242-valid-anagram](https://github.com/varun-kumar0420/LEETCODE/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/varun-kumar0420/LEETCODE/tree/master/0645-set-mismatch) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/varun-kumar0420/LEETCODE/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/varun-kumar0420/LEETCODE/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -100,6 +102,7 @@
 | ------- |
 | [0015-3sum](https://github.com/varun-kumar0420/LEETCODE/tree/master/0015-3sum) |
 | [0242-valid-anagram](https://github.com/varun-kumar0420/LEETCODE/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/varun-kumar0420/LEETCODE/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/varun-kumar0420/LEETCODE/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -117,6 +120,7 @@
 | [0168-excel-sheet-column-title](https://github.com/varun-kumar0420/LEETCODE/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/varun-kumar0420/LEETCODE/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0268-missing-number) |
 | [1903-largest-odd-number-in-string](https://github.com/varun-kumar0420/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/varun-kumar0420/LEETCODE/tree/master/1927-sum-game) |
 | [2527-find-xor-beauty-of-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/2527-find-xor-beauty-of-array) |
@@ -156,12 +160,14 @@
 | [0035-search-insert-position](https://github.com/varun-kumar0420/LEETCODE/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/varun-kumar0420/LEETCODE/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/varun-kumar0420/LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/varun-kumar0420/LEETCODE/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/varun-kumar0420/LEETCODE/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/varun-kumar0420/LEETCODE/tree/master/0645-set-mismatch) |
 | [2527-find-xor-beauty-of-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/2527-find-xor-beauty-of-array) |
 ## Recursion
