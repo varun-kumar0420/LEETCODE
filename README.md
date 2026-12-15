@@ -125,6 +125,7 @@
 | [0189-rotate-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/varun-kumar0420/LEETCODE/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/varun-kumar0420/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/varun-kumar0420/LEETCODE/tree/master/1927-sum-game) |
 | [2527-find-xor-beauty-of-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/2527-find-xor-beauty-of-array) |
@@ -178,10 +179,12 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/varun-kumar0420/LEETCODE/tree/master/0231-power-of-two) |
+| [0509-fibonacci-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/varun-kumar0420/LEETCODE/tree/master/0152-maximum-product-subarray) |
+| [0509-fibonacci-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0509-fibonacci-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -206,4 +209,8 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0912-sort-an-array) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
