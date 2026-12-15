@@ -77,6 +77,7 @@
 | [0645-set-mismatch](https://github.com/varun-kumar0420/LEETCODE/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/varun-kumar0420/LEETCODE/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/varun-kumar0420/LEETCODE/tree/master/0867-transpose-matrix) |
+| [0912-sort-an-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1572-matrix-diagonal-sum](https://github.com/varun-kumar0420/LEETCODE/tree/master/1572-matrix-diagonal-sum) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/varun-kumar0420/LEETCODE/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -106,6 +107,7 @@
 | [0242-valid-anagram](https://github.com/varun-kumar0420/LEETCODE/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/varun-kumar0420/LEETCODE/tree/master/0645-set-mismatch) |
+| [0912-sort-an-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/varun-kumar0420/LEETCODE/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/varun-kumar0420/LEETCODE/tree/master/3731-find-missing-elements) |
@@ -180,4 +182,28 @@
 |  |
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/varun-kumar0420/LEETCODE/tree/master/0152-maximum-product-subarray) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
