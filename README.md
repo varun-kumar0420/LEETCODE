@@ -67,6 +67,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/varun-kumar0420/LEETCODE/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/varun-kumar0420/LEETCODE/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/varun-kumar0420/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/varun-kumar0420/LEETCODE/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/varun-kumar0420/LEETCODE/tree/master/0152-maximum-product-subarray) |
@@ -187,11 +188,13 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/varun-kumar0420/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/varun-kumar0420/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0509-fibonacci-number) |
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/varun-kumar0420/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0912-sort-an-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
