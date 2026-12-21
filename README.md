@@ -124,6 +124,7 @@
 | ------- |
 | [0012-integer-to-roman](https://github.com/varun-kumar0420/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/varun-kumar0420/LEETCODE/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/varun-kumar0420/LEETCODE/tree/master/0050-powx-n) |
 | [0168-excel-sheet-column-title](https://github.com/varun-kumar0420/LEETCODE/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/varun-kumar0420/LEETCODE/tree/master/0231-power-of-two) |
@@ -183,6 +184,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/varun-kumar0420/LEETCODE/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/varun-kumar0420/LEETCODE/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
