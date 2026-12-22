@@ -68,6 +68,7 @@
 | [0035-search-insert-position](https://github.com/varun-kumar0420/LEETCODE/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/varun-kumar0420/LEETCODE/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/varun-kumar0420/LEETCODE/tree/master/0053-maximum-subarray) |
+| [0074-search-a-2d-matrix](https://github.com/varun-kumar0420/LEETCODE/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/varun-kumar0420/LEETCODE/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/varun-kumar0420/LEETCODE/tree/master/0152-maximum-product-subarray) |
@@ -140,6 +141,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/varun-kumar0420/LEETCODE/tree/master/0048-rotate-image) |
+| [0074-search-a-2d-matrix](https://github.com/varun-kumar0420/LEETCODE/tree/master/0074-search-a-2d-matrix) |
 | [0867-transpose-matrix](https://github.com/varun-kumar0420/LEETCODE/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/varun-kumar0420/LEETCODE/tree/master/1572-matrix-diagonal-sum) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/varun-kumar0420/LEETCODE/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
@@ -167,6 +169,7 @@
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/varun-kumar0420/LEETCODE/tree/master/0035-search-insert-position) |
+| [0074-search-a-2d-matrix](https://github.com/varun-kumar0420/LEETCODE/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/varun-kumar0420/LEETCODE/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/varun-kumar0420/LEETCODE/tree/master/0162-find-peak-element) |
