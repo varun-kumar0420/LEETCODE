@@ -131,6 +131,7 @@
 | [0189-rotate-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/varun-kumar0420/LEETCODE/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/varun-kumar0420/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/varun-kumar0420/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/varun-kumar0420/LEETCODE/tree/master/1927-sum-game) |
@@ -228,4 +229,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0509-fibonacci-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/varun-kumar0420/LEETCODE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
