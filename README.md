@@ -134,6 +134,7 @@
 | [0319-bulb-switcher](https://github.com/varun-kumar0420/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/varun-kumar0420/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
+| [1922-count-good-numbers](https://github.com/varun-kumar0420/LEETCODE/tree/master/1922-count-good-numbers) |
 | [1927-sum-game](https://github.com/varun-kumar0420/LEETCODE/tree/master/1927-sum-game) |
 | [2527-find-xor-beauty-of-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/2527-find-xor-beauty-of-array) |
 | [2864-maximum-odd-binary-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/2864-maximum-odd-binary-number) |
@@ -193,6 +194,7 @@
 | [0050-powx-n](https://github.com/varun-kumar0420/LEETCODE/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/varun-kumar0420/LEETCODE/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0509-fibonacci-number) |
+| [1922-count-good-numbers](https://github.com/varun-kumar0420/LEETCODE/tree/master/1922-count-good-numbers) |
 ## Dynamic Programming
 |  |
 | ------- |
