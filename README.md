@@ -96,6 +96,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/varun-kumar0420/LEETCODE/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/varun-kumar0420/LEETCODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3731-find-missing-elements](https://github.com/varun-kumar0420/LEETCODE/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/varun-kumar0420/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -107,6 +108,7 @@
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/varun-kumar0420/LEETCODE/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/varun-kumar0420/LEETCODE/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3731-find-missing-elements](https://github.com/varun-kumar0420/LEETCODE/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/varun-kumar0420/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -118,6 +120,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/varun-kumar0420/LEETCODE/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/varun-kumar0420/LEETCODE/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/varun-kumar0420/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -166,6 +169,7 @@
 | [1920-build-array-from-permutation](https://github.com/varun-kumar0420/LEETCODE/tree/master/1920-build-array-from-permutation) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/2022-convert-1d-array-into-2d-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/varun-kumar0420/LEETCODE/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3842-toggle-light-bulbs](https://github.com/varun-kumar0420/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Game Theory
 |  |
 | ------- |
