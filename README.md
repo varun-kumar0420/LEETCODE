@@ -93,6 +93,7 @@
 | [2022-convert-1d-array-into-2d-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2527-find-xor-beauty-of-array](https://github.com/varun-kumar0420/LEETCODE/tree/master/2527-find-xor-beauty-of-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/varun-kumar0420/LEETCODE/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/varun-kumar0420/LEETCODE/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/varun-kumar0420/LEETCODE/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/varun-kumar0420/LEETCODE/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3731-find-missing-elements](https://github.com/varun-kumar0420/LEETCODE/tree/master/3731-find-missing-elements) |
