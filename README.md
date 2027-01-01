@@ -242,4 +242,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/varun-kumar0420/LEETCODE/tree/master/0319-bulb-switcher) |
+## Database
+|  |
+| ------- |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/varun-kumar0420/LEETCODE/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 <!---LeetCode Topics End-->
