@@ -247,6 +247,7 @@
 ## Database
 |  |
 | ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/varun-kumar0420/LEETCODE/tree/master/0181-employees-earning-more-than-their-managers) |
 | [1393-capital-gainloss](https://github.com/varun-kumar0420/LEETCODE/tree/master/1393-capital-gainloss) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/varun-kumar0420/LEETCODE/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 <!---LeetCode Topics End-->
