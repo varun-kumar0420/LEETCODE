@@ -18,6 +18,7 @@
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/varun-kumar0420/LEETCODE/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1678-goal-parser-interpretation](https://github.com/varun-kumar0420/LEETCODE/tree/master/1678-goal-parser-interpretation) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/varun-kumar0420/LEETCODE/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
+| [1796-second-largest-digit-in-a-string](https://github.com/varun-kumar0420/LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/varun-kumar0420/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/varun-kumar0420/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/varun-kumar0420/LEETCODE/tree/master/1927-sum-game) |
@@ -106,6 +107,7 @@
 | [0242-valid-anagram](https://github.com/varun-kumar0420/LEETCODE/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/varun-kumar0420/LEETCODE/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/varun-kumar0420/LEETCODE/tree/master/0645-set-mismatch) |
+| [1796-second-largest-digit-in-a-string](https://github.com/varun-kumar0420/LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/varun-kumar0420/LEETCODE/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/varun-kumar0420/LEETCODE/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3731-find-missing-elements](https://github.com/varun-kumar0420/LEETCODE/tree/master/3731-find-missing-elements) |
